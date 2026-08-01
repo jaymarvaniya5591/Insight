@@ -1,0 +1,141 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --bg: #efece6;
+}
+
+* {
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+html.lenis,
+html.lenis body {
+  height: auto;
+}
+
+.lenis.lenis-smooth {
+  scroll-behavior: auto !important;
+}
+
+.lenis.lenis-smooth [data-lenis-prevent] {
+  overscroll-behavior: contain;
+}
+
+.lenis.lenis-stopped {
+  overflow: hidden;
+}
+
+body {
+  /* Soft, static greige gradient wash - no animation, cheap to paint. */
+  background-color: var(--bg);
+  background-image:
+    radial-gradient(60rem 60rem at 15% -10%, rgba(255, 255, 255, 0.7), transparent 60%),
+    radial-gradient(50rem 50rem at 100% 0%, rgba(205, 218, 228, 0.35), transparent 55%),
+    radial-gradient(60rem 60rem at 50% 120%, rgba(176, 139, 111, 0.14), transparent 60%);
+  background-attachment: fixed;
+  color: #33302a;
+  font-family: var(--font-geist-sans), system-ui, sans-serif;
+  overflow-x: hidden;
+}
+
+::selection {
+  background: #cddae4;
+  color: #33302a;
+}
+
+::-webkit-scrollbar {
+  width: 10px;
+}
+::-webkit-scrollbar-track {
+  background: #ece9e3;
+}
+::-webkit-scrollbar-thumb {
+  background: #c3bcae;
+  border-radius: 999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #a39b8b;
+}
+
+@layer components {
+  /* ---- Glassmorphism system (capped blur = fast) ---- */
+  .glass {
+    background: rgba(245, 243, 239, 0.55);
+    backdrop-filter: blur(12px) saturate(150%);
+    -webkit-backdrop-filter: blur(12px) saturate(150%);
+    border: 1px solid rgba(255, 255, 255, 0.55);
+  }
+  .glass-strong {
+    background: rgba(245, 243, 239, 0.72);
+    backdrop-filter: blur(16px) saturate(160%);
+    -webkit-backdrop-filter: blur(16px) saturate(160%);
+    border: 1px solid rgba(255, 255, 255, 0.6);
+  }
+  .glass-dark {
+    background: rgba(51, 48, 42, 0.38);
+    backdrop-filter: blur(12px) saturate(150%);
+    -webkit-backdrop-filter: blur(12px) saturate(150%);
+    border: 1px solid rgba(255, 255, 255, 0.18);
+  }
+  .glass-btn {
+    background: rgba(245, 243, 239, 0.5);
+    backdrop-filter: blur(10px) saturate(150%);
+    -webkit-backdrop-filter: blur(10px) saturate(150%);
+    border: 1px solid rgba(255, 255, 255, 0.5);
+    transition: background 0.3s ease, transform 0.3s ease, box-shadow 0.3s ease;
+  }
+  .glass-btn:hover {
+    background: rgba(245, 243, 239, 0.75);
+  }
+  .glass-card {
+    background: rgba(245, 243, 239, 0.45);
+    backdrop-filter: blur(14px) saturate(150%);
+    -webkit-backdrop-filter: blur(14px) saturate(150%);
+    border: 1px solid rgba(255, 255, 255, 0.5);
+  }
+}
+
+@layer utilities {
+  .text-balance {
+    text-wrap: balance;
+  }
+  .text-pretty {
+    text-wrap: pretty;
+  }
+  .gradient-text {
+    background: linear-gradient(120deg, #33302a 0%, #645d51 40%, #6489a3 100%);
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+  }
+  .no-scrollbar::-webkit-scrollbar {
+    display: none;
+  }
+  .no-scrollbar {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+  }
+  /* Defer paint/layout of below-the-fold sections for a snappier first render. */
+  .cv-auto {
+    content-visibility: auto;
+    contain-intrinsic-size: 1px 900px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.001ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.001ms !important;
+    scroll-behavior: auto !important;
+  }
+}

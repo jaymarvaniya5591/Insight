@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="800" viewBox="0 0 640 800" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#dcd7cd"/>
+      <stop offset="0.5" stop-color="#cddae4"/>
+      <stop offset="1" stop-color="#c3bcae"/>
+    </linearGradient>
+    <linearGradient id="fig" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#a9c2d3"/>
+      <stop offset="1" stop-color="#6489a3"/>
+    </linearGradient>
+  </defs>
+  <rect width="640" height="800" fill="url(#bg)"/>
+  <circle cx="320" cy="300" r="120" fill="url(#fig)" opacity="0.9"/>
+  <path d="M120 800c0-140 90-250 200-250s200 110 200 250" fill="url(#fig)" opacity="0.9"/>
+  <text x="320" y="740" text-anchor="middle" font-family="system-ui, sans-serif" font-size="30" fill="#4a453c" opacity="0.8">Marvin Tholiya</text>
+  <text x="320" y="775" text-anchor="middle" font-family="system-ui, sans-serif" font-size="18" fill="#645d51" opacity="0.65">Add photo at /public/marvin.jpg</text>
+</svg>
