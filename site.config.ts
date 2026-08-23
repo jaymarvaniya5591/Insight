@@ -5,7 +5,7 @@
  *  Change anything here and it updates across the whole website.
  *
  *  MOST COMMON EDITS:
- *  - contactEmail  -> switch from Jay's email to Marvin's later
+ *  - contactEmail  -> public contact email
  *  - booking.url   -> paste the Cal.com (or Calendly) event link
  *  - phone         -> practice phone number
  *  See README.md for the full setup guide (Cal.com + Google Meet).
@@ -20,8 +20,7 @@ export const site = {
     "Insight offers premium, evidence-based online psychology consultations with Marvin Tholiya. Confidential teleconsultation for anxiety, depression, stress, relationships and more.",
 
   // ---- Contact -------------------------------------------------------------
-  // Currently Jay's email. Later, change this single line to Marvin's email.
-  contactEmail: "jaypatel.iitkgp@gmail.com",
+  contactEmail: "marvintholiya9@gmail.com",
   phone: "+91 94274 30366",
   phoneHref: "tel:+919427430366",
   whatsappHref: "https://wa.me/919427430366",
@@ -44,7 +43,7 @@ export const site = {
     provider: "calcom" as "calcom" | "calendly",
     // For Cal.com use "username/event-slug". For Calendly use the full https URL.
     // This event lets the client pick a 30-min or 60-min slot.
-    url: "jay-marvaniya-5e7bf5/teleconsultation",
+    url: "marvin-patel-srwrpw/teleconsultation",
     consultationLengthMins: 60,
   },
 

@@ -40,9 +40,8 @@ Everything editable lives in [`site.config.ts`](site.config.ts). The most common
 | Availability days / hours          | `availability`                 |
 | Doctor name / title / credentials  | `doctor`                       |
 
-> The email is currently `jaypatel.iitkgp@gmail.com`. To switch to Marvin's
-> email later, change `contactEmail` **and** the email on the Cal.com account
-> (step 3 below).
+> The contact email is currently `marvintholiya9@gmail.com`. To change it later,
+> update `contactEmail` **and** the email on the Cal.com account (step 3 below).
 
 ---
 
@@ -51,8 +50,7 @@ Everything editable lives in [`site.config.ts`](site.config.ts). The most common
 This gives you: auto Google Meet link in the invite, the slot blocked on Google
 Calendar, and confirmation emails to **both** the client and Marvin.
 
-1. **Create a Cal.com account** at https://cal.com using `jaypatel.iitkgp@gmail.com`
-   (you can transfer/change to Marvin's email later).
+1. **Create a Cal.com account** at https://cal.com using `marvintholiya9@gmail.com`.
 2. **Connect Google Calendar:** Settings → Apps → install **Google Calendar**
    and authorize it. This is what blocks the calendar and adds events for both
    parties.
